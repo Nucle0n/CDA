@@ -1,29 +1,31 @@
 import { createApp } from './vue.esm.browser.js';
 
+
 const myApp = {
-    // La partie data contient les variables
     data() {
         return {
             nom: "Mike",
             age: 20,
             ageRetraite: 64,
-            intervalle: 1,
+            intervalle: 1
         }
     },
 
-    // Lorsque l'app est prête (lien entre JS et HTML fait) on dit quelle est montée
-    mounted() {
-        // Chargement des données
-
-    },
-
     computed: {
-        ageCalcul(){
+        ageCalcule() {
             return this.ageRetraite - this.age;
-        },        
+        },
+
+        estMajeur() {
+            return this.age >= 18;
+        },
+
+        plusDe30Ans() {
+            return this.age > 30;
+        }
+
     },
 
-    // Nos fonctions :
     methods: {
         vieillir() {
             this.age++;
@@ -33,12 +35,9 @@ const myApp = {
             let toto = event.target.dataset.toto;
             console.log(toto);
             this.age -= toto;
-        }
+        },
     }
+    
 }
 
 createApp(myApp).mount('#monApp');
-
-/* rajeunir.addEventListener('click', function(event) {
-
- }) */

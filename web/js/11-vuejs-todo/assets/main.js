@@ -8,42 +8,45 @@ class Task {
     }
 
     isValid() {
-        if (this.newTaskName.trim().length < 1) {
+        if(this.newTaskName.trim().length < 1) {
             alert('Le nom de la tâche ne peut pas être vide !!!');
             return;
         }
     }
+    
 }
 
 const app = {
     data() {
         return {
             registeredTasks: [],
-            taskLevels: '[1, 2, 3, 4, 5]',
+            taskLevels: [1, 2, 3, 4, 5],
             newTaskName: '',
-            newTaskLevel: '1',
+            newTaskLevel: 1,
             newTaskDeadline: '',
         }
-    },
+    }, 
 
     mounted() {
+        
         let fromLocalStorage = localStorage.getItem('tasks');
-        this.registeredTasks = JSON.parse();
+        this.registeredTasks = JSON.parse(fromLocalStorage);
     },
 
     methods: {
         addTask() {
             let newTask = new Task(
-                this.newTaskName,
-                this.newTaskLevel,
+                this.newTaskName, 
+                this.newTaskLevel, 
                 this.newTaskDeadline
-            );
+            ); 
             this.registeredTasks.push(newTask);
             this.clearForm();
             this.saveData();
+
         },
         clearForm() {
-            this.newTaskName ='';
+            this.newTaskName = '';
             this.newTaskLevel = 1;
             this.newTaskDeadline = '';
         },
