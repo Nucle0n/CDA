@@ -7,8 +7,8 @@
     <link rel="stylesheet" href="./assets/css/main.css" />
     <script src="./assets/js/script.js" type="module"></script>
   </head>
-  <body id="app">
-    <main>
+  <body>
+    <main id="app">
         <h1>{{ msg }}</h1>
         <button id="btn+" @click="increase">increase</button>
         <button id="btn-" @click="decrease">decrease</button>
@@ -18,7 +18,7 @@
         <label id="value"> Font-Size :
             <input type="number" v-model="fontSize">
         </label>
-        <span>Current font-size = {{ fontSize }}</span>
+        <span ref="element"></span>
         <p :style="{fontSize: fontSize + 'px'}">Lorem ipsum dolor sit amet consectetur adipisicing elit. Et perferendis illo, laboriosam reprehenderit provident iure autem blanditiis ipsum omnis, veritatis repellendus sed officia quia. A asperiores vero ducimus in iste.</p>
     </main>
   </body>

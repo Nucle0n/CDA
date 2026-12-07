@@ -12,10 +12,12 @@ const myApp = {
     methods: {
         increase() {
             this.fontSize += this.step;
+            this.$refs.element.textContent="(Taille du texte : " + this.fontSize + "px. Direction : ++)";
         },
 
         decrease() {
             this.fontSize -= this.step;
+            this.$refs.element.textContent="(Taille du texte : " + this.fontSize + "px. Direction --)";
         }
     }
 }
