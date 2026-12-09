@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>03-directives-vbind</title>
+
+    <link rel="stylesheet" href="./assets/css/main.css" />
+
+    <script src="./assets/js/script.js" type="module"></script>
+  </head>
+  <body>
+    <main id="app">
+      <h1>03-directives-vbind</h1>
+      <article>
+        <div>
+          <p :style="textStyle">{{ message }}</p>
+        </div>
+        <p>
+          <span>Taille du texte</span
+          ><span :style="{ textAlign: textAlign }">{{ fontSize }} px</span>
+        </p>
+        <div class="half">
+            <button class="btnSS" @click="decreaseFontSize">- {{ step }} px</button>
+            <button class="btnSS" @click="increaseFontSize">+ {{ step }} px</button>
+        </div>
+        <p>Couleur du texte</p>
+        <div class="tiers">
+            <button class="btnCol R" @click="setRed">Rouge</button>
+            <button class="btnCol B" @click="setBlue">Bleu</button>
+            <button class="btnCol V" @click="setGreen">Vert</button>
+        </div>
+        <p>Mise en forme</p>
+        <div class="half">
+            <button class="btnSS stl" @click="toggleBold">Gras</button>
+            <button class="btnSS stl" @click="toggleBackground">Changer le fond</button>
+        </div>
+        <hr />
+        <button class="btnReset stl" v-on:click="reset">Réinitialiser</button>
+      </article>
+    </main>
+  </body>
+</html>

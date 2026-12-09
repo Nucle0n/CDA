@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background-color: black;
+
+  main {
+    border-radius: 12px;
+    min-width: 80vw;
+    
+    color: white;
+    background-color: #1b1b1b;
+
+    h1 {
+      color: rgb(180, 180, 180);
+
+      font-size: small;
+      font-weight: 400;
+
+      margin-bottom: 0;
+      padding: 10px;
+    }
+
+    article {
+      padding: 10px;
+
+      div {
+        /* border: solid; */
+        /* border-style: none; */
+        /* border-color: #FFF0; */
+        /* background-color: white; */
+        /* margin: 10px; */
+
+        p {
+          border-radius: 12px;
+          min-height: 100%;
+          text-align: center;
+          padding: 10% 0;
+          margin: 0;
+        }
+      }
+
+      hr {
+        width: 95%;
+        border: none;
+        height: 1px;
+        background-color: #3d3d3d;
+      }
+    }
+  }
+}
+
+button {
+  width: 45%;
+  border: 1px solid #3d3d3d;
+  border-radius: 50px;
+
+  color: #ededed;
+  background-color: #1b1b1b;
+
+  padding: 8px 12px;
+}
+
+.half {
+    display: flex;
+}
+
+.tiers {
+    display: flex;
+}
+
+.half, .tiers {
+    gap: 10px;
+}
+
+.btnCol {
+    width: 33%;
+}
+
+.R {
+    color: red;
+}
+
+.B {
+    color: blue;
+}
+
+.V {
+    color: green;
+}
+
+.btnSS {
+    width: 50%;
+}
+
+.stl {
+    font-weight: bold;
+}
+
+.btnReset {
+    width: 100%;
+}
+
+span {
+  display: inline-block;
+  width: 50%;
+}
