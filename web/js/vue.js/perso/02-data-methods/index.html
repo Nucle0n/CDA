@@ -1,21 +1,34 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>02-data-methods</title>
-    <link rel="stylesheet" href="./assets/css/main.css">
-    <script src="./assets/js/script.js" defer></script>
-</head>
-<body>
+
+    <link rel="stylesheet" href="./assets/css/main.css" />
+    <script src="./assets/js/script.js" type="module"></script>
+  </head>
+  <body>
     <main id="app">
-        <h1>Bonjour {{ firstName }} !</h1>
-        <p>J'ai {{ age }} ans.</p>
-        <button @click></button>
-        <button></button>
-        <p>Je suis actuellement en formation {{ training }}.</p>
-        <p>L'année prochaine, j'aurai {{ age + 1 }} ans.</p>
-        <p>Mon prénom contient {{ firstName.length }} caractères.</p>
+      <h1>{{ sayHello }}</h1>
+      <p>Computed fullName = {{ fullName }}</p>
+      <h2>{{ computedMsg }}</h2>
+      <p>J'ai {{ age }} ans.</p>
+      <button @click="decreaseAge">Diminuer l'âge</button>
+      <!-- v-on: equivalent à @click ! -->
+      <button v-on:click="increaseAge">Augmenter l'âge</button>
+      <hr />
+      <p>Pas d'incrémentation : {{ step }}</p>
+      <button @click="decreaseStep">Diminuer le pas</button>
+      <button @click="increaseStep">Augmenter le pas</button>
+      <hr />
+      <p>L'année prochaine, j'aurai {{ age + 1 }} ans.</p>
+      <p>Computed = {{ nextYearAge }}</p>
+      <button v-on:click="reset">Réinitialiser</button>
+      <hr />
+      <p>Je suis actuellement en formation {{ training }}.</p>
+      <button @click="changeTraining">Changer de formation</button>
+      <p>Mon prénom contient {{ firstName.length }} caractères.</p>
     </main>
-</body>
+  </body>
 </html>
