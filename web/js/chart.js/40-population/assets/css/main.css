@@ -1,0 +1,45 @@
+:root {
+    --secondary-color: #EEE;
+    --link-color: #6F6FA0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    main {
+        h1 {
+
+        }
+        p {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            input {
+                font-weight: bold;
+
+                border-style: none;
+                border-radius: 2px;
+                
+                color: var(--link-color) ;
+                background-color: var(--secondary-color);
+
+                padding: 8px;
+
+                cursor: pointer;
+
+                box-shadow: 0px 2px 3px #00000055;
+
+                &:hover {
+                    box-shadow: 0px 1px 1px #00000055;
+                }
+            }
+        }
+
+        canvas {
+            border: 1px dashed red;
+        }
+    }
+}
