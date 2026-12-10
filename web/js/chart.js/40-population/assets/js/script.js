@@ -40,20 +40,48 @@ const context = popCanvas.getContext("2d");
 // //}
 
 const configuration = {
-    type: "bar",
+    // type: "bar",
+    // type: "line",
 
     data: {
-        labels: ["1950", "1960", "1970"],
+        labels: ["1950", "1960", "1970", "1980", "1990", "2000"],
 
         datasets: [
             {
-                label: "Population",
-                data: [40, 45, 50]
+                type: "bar",
+                label: "France",
+                data: [42, 46, 51, 54, 57, 59]
+            },
+            {
+                type: "line",
+                label: "Italie",
+                data: [47, 50, 54, 56, 57, 57]
             }
         ]
     }
 };
 
 const populationChart = new Chart(context, configuration);
+console.log(configuration.data.datasets[0].data[2]);
 // console.log(populationChart);
 // console.log(populationChart.data);
+
+
+// // equivalent :
+// const populationChart = new Chart(context, {
+//     type: "bar",
+
+//     data: {
+//         labels: ["1950", "1960", "1970"],
+
+//         datasets: [
+//             {
+//                 label: "Population",
+//                 data: [40, 45, 50]
+//             }
+//         ]
+//     }
+// });
+
+configuration.data.datasets[0].data[2] = 20;
+

@@ -39,7 +39,7 @@ body {
         }
 
         canvas {
-            border: 1px dashed red;
+            /* border: 1px dashed red; */
         }
     }
 }
